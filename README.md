@@ -39,7 +39,7 @@ DormDesigner isn't affiliated with UMBC.
 
 ## Run it
 
-It's a static site with no build step. Open `index.html` in a browser, or publish the repo with GitHub Pages (Settings → Pages → deploy from the `main` branch, root folder). The pages link to each other and share the files in `assets/`.
+It's a static site with no build step. Open `index.html` in a browser, or publish the repo with GitHub Pages (Settings → Pages → deploy from the `main` branch, root folder). The pages link to each other and share the files in `assets/`. After changing a file in `assets/`, run `python3 tools/stamp-assets.py` so browsers load the new version instead of a cached one.
 
 To check every layout for furniture that overlaps, crosses a wall or blocks a door, and that beds and wardrobes keep their real sizes, run:
 
