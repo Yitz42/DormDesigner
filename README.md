@@ -10,8 +10,8 @@ The site speaks to the three groups DormDesigner works with: parents and univers
 
 | Page | What's there |
 |---|---|
-| `index.html` | Home: what we do, who we work with, how it works, packages at a glance |
-| `parents.html` | For parents: what's included, the year from order to pickup, shared savings, FAQ, and the room order form |
+| `index.html` | Home: a short introduction, one card each for parents, universities and students, and the same room before and after |
+| `parents.html` | For parents: the time, cost and waste of doing it yourself, what's included, the year from order to pickup, shared savings, FAQ, and the room order form |
 | `students.html` | For students: what they choose (colors, posters, lighting, major setup), their year, roommates, and FAQ |
 | `universities.html` | For universities: partnership benefits, how a partnership runs, the pilot offer, what UMBC residents told us, FAQ, and a partnership inquiry form |
 | `packages.html` | Essentials ($450/yr), Basic ($850/yr), Deluxe ($1,500/yr), setups for majors, shared savings, and how we compare |
