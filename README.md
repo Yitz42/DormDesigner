@@ -6,12 +6,13 @@ Example website for DormDesigner, a dorm setup and decor rental service (ENTR 20
 
 ## What's on the site
 
-The site speaks to DormDesigner's two clients, parents and university housing, following the customer discovery work. Students still choose their own colors, posters and major setup.
+The site speaks to the three groups DormDesigner works with: parents and university housing, who usually place the order, and the students who live in the room and choose how it looks.
 
 | Page | What's there |
 |---|---|
 | `index.html` | Home: what we do, who we work with, how it works, packages at a glance |
 | `parents.html` | For parents: what's included, the year from order to pickup, shared savings, FAQ, and the room order form |
+| `students.html` | For students: what they choose (colors, posters, lighting, major setup), their year, roommates, and FAQ |
 | `universities.html` | For universities: partnership benefits, how a partnership runs, the pilot offer, what UMBC residents told us, FAQ, and a partnership inquiry form |
 | `packages.html` | Essentials ($450/yr), Basic ($850/yr), Deluxe ($1,500/yr), setups for majors, shared savings, and how we compare |
 | `planner.html` | Room planner: pick a UMBC floor plan, a package, a color palette and a major setup, and see the room in 2D or 3D |

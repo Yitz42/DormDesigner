@@ -459,15 +459,15 @@ footer .team b { color: var(--ink); font-weight: 500; }
 .tier .shot img { border-radius: 10px; }
 
 /* Home: clients, stats, package overview, call to action */
-.clients { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.client { display: grid; gap: 12px; align-content: start; padding: 28px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s; min-width: 0; }
+.clients { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.client { display: flex; flex-direction: column; gap: 12px; padding: 28px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s; min-width: 0; }
 .client:hover { border-color: var(--accent); box-shadow: 0 16px 30px -24px rgba(20, 32, 58, .45); }
 .client h3 { font-size: 1.6rem; }
 .client p { color: var(--muted); }
 .client ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
 .client li { display: flex; gap: 10px; align-items: baseline; }
 .client li::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); transform: translateY(-2px); }
-.client .more { color: var(--accent); font-weight: 600; margin-top: 6px; }
+.client .more { color: var(--accent); font-weight: 600; margin-top: auto; padding-top: 6px; }
 .client .more::after { content: " \2192"; }
 .stats { border-block: 1px solid var(--rule); background: var(--surface); }
 .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }

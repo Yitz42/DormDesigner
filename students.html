@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For students · DormDesigner</title>
+<meta name="description" content="Design your UMBC dorm room with DormDesigner: colors, posters, lighting and a setup for your major.">
+<link rel="icon" type="image/png" href="assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="students">
+<a class="skip" href="#content">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sleep" viewBox="0 0 24 24"><path d="M3 18V8M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></symbol>
+  <symbol id="i-desk" viewBox="0 0 24 24"><path d="M3 20h18M5 20V10h14v10M9 10l2-5 4 1"/><path d="M14 4.5l2.5 2"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M3 7h4l2-2.5h6L17 7h4v12H3z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.3 8-8 9-4.7-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-price" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v18M17 7H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H6"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+  <symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5l-3 6M12 15l3 6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/><path d="M7.5 14h3v3h-3z"/></symbol>
+  <symbol id="i-recycle" viewBox="0 0 24 24"><path d="M7 19H4l3.5-6M17 19h3l-3.5-6M9 5l3-2 3 2M12 3v7M5 13l2-3 3 1.5M19 13l-2-3-3 1.5M8 19h8"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2s-1-1.6-1-2.6S13.8 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></symbol>
+  <symbol id="i-poster" viewBox="0 0 24 24"><path d="M5 3h14v18H5z"/><path d="M5 16l4-4 3 3 3-4 4 5"/><circle cx="9.5" cy="8" r="1.5"/></symbol>
+  <symbol id="i-easel" viewBox="0 0 24 24"><path d="M12 2v3M6 21l5-16M18 21l-5-16M12 14v7"/><path d="M5 5h14v8H5z"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-seat" viewBox="0 0 24 24"><path d="M7 12V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v7M5 12h14v4H5zM7 16v5M17 16v5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8" r="1.5"/></symbol>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="DormDesigner home">
+      <img class="mark" src="assets/mark.png" alt="" width="34" height="34">
+      <span class="wordmark">DormDesigner</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="siteNav"><span class="sr-only">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="siteNav" aria-label="Main">
+      <a href="parents.html">For parents</a>
+      <a href="universities.html">For universities</a>
+      <a href="students.html" aria-current="page">For students</a>
+      <a href="packages.html">Packages</a>
+      <a href="planner.html">Room planner</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="parents.html#reserve">Order a room</a>
+    </nav>
+  </div>
+</header>
+<main id="content">
+  <section class="page-head with-media">
+    <div class="wrap">
+      <div class="head-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">For students</span></nav>
+      <p class="eyebrow">For students</p>
+      <h1>Your room, your way</h1>
+      <p class="lede">Your family or your school takes care of the order and the delivery. You decide how it looks: colors, posters, lighting and a setup for your major, all ready before you arrive.</p>
+      <div class="ctas"><a class="btn btn-primary" href="planner.html">Design your room</a><a class="btn btn-ghost" href="parents.html">Share it with a parent</a></div>
+      </div>
+      <figure class="shot"><img src="assets/img/room-deluxe.jpg" alt="A Harbor Hall single room set up by DormDesigner: bedding in the student's colors, posters, a rug, beanbag, mini-fridge, desk lamp and an easel" width="1600" height="992"><figcaption>A Harbor Hall single on the Deluxe package, from the room planner</figcaption></figure>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What you choose</p>
+        <h2>The look is up to you</h2>
+      </div>
+      <div class="points">
+        <div class="point"><svg aria-hidden="true"><use href="#i-palette"/></svg><h3>Your colors</h3><p>Pick a palette for your bedding, blinds and accents: Berry, Sea glass, Citrus, Midnight or Sage.</p></div>
+        <div class="point"><svg aria-hidden="true"><use href="#i-poster"/></svg><h3>Your posters</h3><p>Choose 3 designs with Basic or 5 with Deluxe, all printed at 11″ × 17″ so they hang as a set. They're yours to keep.</p></div>
+        <div class="point"><svg aria-hidden="true"><use href="#i-easel"/></svg><h3>A setup for your major</h3><p>An easel for art, two monitors for engineering or a keyboard stand for music, set up where it doesn't block the desk or closet.</p></div>
+        <div class="point"><svg aria-hidden="true"><use href="#i-bulb"/></svg><h3>Lighting</h3><p>A desk lamp with wireless charging, and with Deluxe a neon light strip in your colors.</p></div>
+        <div class="point"><svg aria-hidden="true"><use href="#i-seat"/></svg><h3>Somewhere to relax</h3><p>With Deluxe: a beanbag, an upgraded desk chair, a throw and accent pillows, and a rug.</p></div>
+        <div class="point"><svg aria-hidden="true"><use href="#i-tag"/></svg><h3>Keep what you love</h3><p>Sheets, towels, posters and a few other pieces are yours to keep. Anything else can be bought at the end of the year.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Your year</p>
+        <h2>From planning to move-in, and back in May</h2>
+      </div>
+      <ol class="timeline"><li><span class="when">Now</span><div><h3>Design it</h3><p>Pick your hall in the room planner, try packages and colors, and see the room in 2D or 3D.</p></div></li><li><span class="when">When you're ready</span><div><h3>Send it home</h3><p>Show your family the design. They place the order, or your school does if it partners with us.</p></div></li><li><span class="when">Until two weeks before</span><div><h3>Change your mind</h3><p>Swap colors, posters or your major setup as often as you like.</p></div></li><li><span class="when">Move-in day</span><div><h3>Walk in</h3><p>Your room is already set up. Unpack your clothes and you're done.</p></div></li><li><span class="when">May</span><div><h3>Pack light</h3><p>We collect everything after finals. Keep your Keep items, and buy anything else you want to hold on to.</p></div></li></ol>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Roommates</p>
+        <h2>Your side stays yours</h2>
+        <p class="lede">In a shared room, everything you order goes on your side, near your bed and desk, and out of the way of doors and walkways. If your roommates order too, you share one bigger rug and one mini-fridge, and each of you pays less.</p>
+      </div>
+      <div class="faq">
+        <details><summary>Can I still bring my own things?</summary><p>Of course. We set up the basics and the look; your photos, plants and favorite things from home fit right in.</p></details>
+        <details><summary>What if my roommate doesn't order?</summary><p>That's fine. Only your side of the room is set up, and theirs stays as the university provides it.</p></details>
+        <details><summary>Can I order for myself?</summary><p>Yes. Most orders come from a parent or through the university, but you can place one yourself.</p></details>
+        <details><summary>What if something breaks during the year?</summary><p>Tell us and we repair or replace it. Normal wear is covered.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="cta-band">
+    <div class="wrap">
+      <div><h2>Start designing</h2><p>See your room on the real floor plan for your hall, then share it with your family.</p></div>
+      <div class="ctas"><a class="btn btn-light" href="planner.html">Open the room planner</a><a class="btn btn-outline-light" href="parents.html#reserve">Send to a parent</a></div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="DormDesigner home"><img class="mark" src="assets/mark.png" alt="" width="34" height="34"><span class="wordmark">DormDesigner</span></a>
+        <p>Dorm room setup and decor rental for UMBC students, working with families and university housing.</p>
+      </div>
+      <nav aria-label="Clients"><h2>Clients</h2><a href="parents.html">For parents</a><a href="parents.html#reserve">Order a room</a><a href="universities.html">For universities</a><a href="universities.html#inquiry">Partnership inquiry</a><a href="students.html">For students</a></nav>
+      <nav aria-label="Company"><h2>Company</h2><a href="packages.html">Packages</a><a href="planner.html">Room planner</a><a href="about.html">About us</a></nav>
+      <div><h2>ENTR 200 · Group A</h2><p class="names">Patrick Gray<br>Ayooluwatomi Akeju<br>Yitzchuk Rosenblat<br>Yuvan Vijayabaskar<br>De'Angelo Pierce</p></div>
+    </div>
+    <p class="legal">An example concept site for a student business. Floor plans are redrawn from UMBC Residential Life's published hall and apartment plans, and building details come from reslife.umbc.edu and UMBC's 360° tours. DormDesigner is not affiliated with or endorsed by UMBC.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
